@@ -47,3 +47,10 @@
     "typescript": "^5"
   }
 }
+
+  "vercel": {
+    "buildCommand": "next build",
+    "outputDirectory": ".next",
+    "installCommand": "npm install"
+  }
+}
